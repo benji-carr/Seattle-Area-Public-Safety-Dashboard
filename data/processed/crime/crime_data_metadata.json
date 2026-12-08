@@ -1,8 +1,8 @@
 {
-  "refreshed_at_utc": "2026-12-07T00:23:55.374385+00:00",
-  "source_start_date": "2024-11-29",
+  "refreshed_at_utc": "2026-12-08T06:10:09.522743+00:00",
+  "source_start_date": "2024-12-02",
   "source_date_column": "offense_date",
-  "row_count": 155717,
+  "row_count": 155523,
   "columns": [
     "report_number",
     "report_date_time",
