@@ -1,5 +1,5 @@
 {
-  "refreshed_at_utc": "2026-12-16T08:46:30.374222+00:00",
+  "refreshed_at_utc": "2026-12-17T00:20:58.419702+00:00",
   "source_dataset_id": "ppi5-g2bj",
   "source_start_date": "2014-01-27T21:10:00",
   "source_end_date": "2026-11-19T20:47:00",
@@ -21,7 +21,7 @@
     "request_count": 4,
     "pages_fetched": 4,
     "row_count": 19602,
-    "elapsed_seconds": 8.746337001999962,
+    "elapsed_seconds": 7.055938810000015,
     "page_size": 5000,
     "exhausted": true
   }
