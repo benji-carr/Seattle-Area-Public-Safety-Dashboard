@@ -1,7 +1,7 @@
 {
-  "refreshed_at_utc": "2026-12-26T22:03:47.164899+00:00",
-  "source_start_date": "2024-12-17",
-  "row_count": 689432,
+  "refreshed_at_utc": "2026-12-27T05:46:48.353409+00:00",
+  "source_start_date": "2024-12-19",
+  "row_count": 689431,
   "columns": [
     "cad_event_number",
     "cad_event_original_time_queued",
@@ -11,10 +11,10 @@
     "latest_queued_time"
   ],
   "query_request_count": 25,
-  "aggregate_rows": 689432,
+  "aggregate_rows": 689431,
   "fallback_events": 0,
   "fallback_dispatch_rows": 0,
-  "metric_source_rows": 689432,
+  "metric_source_rows": 689431,
   "metric_schema_version": 1,
-  "source_end_date_exclusive": "2026-12-22"
+  "source_end_date_exclusive": "2026-12-24"
 }
