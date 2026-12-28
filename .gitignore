@@ -77,3 +77,6 @@ tests/_tmp/
 .pytest_tmp/
 # Pytest temporary directories
 .pytest_tmp*/
+
+# random notebook that doesn't belong in the project
+notebooks/statsprogrammingnb.ipynb
