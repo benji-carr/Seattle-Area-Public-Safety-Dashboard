@@ -1,9 +1,9 @@
 {
-  "refreshed_at_utc": "2026-12-31T23:46:24.671177+00:00",
+  "refreshed_at_utc": "2027-01-01T23:52:53.597020+00:00",
   "source_dataset_id": "ppi5-g2bj",
   "source_start_date": "2014-01-27T21:10:00",
   "source_end_date": "2026-12-19T12:14:00",
-  "row_count": 19638,
+  "row_count": 19662,
   "columns": [
     "uniqueid",
     "incident_num",
@@ -20,8 +20,8 @@
   "last_fetch": {
     "request_count": 4,
     "pages_fetched": 4,
-    "row_count": 19638,
-    "elapsed_seconds": 10.983836415000013,
+    "row_count": 19662,
+    "elapsed_seconds": 8.324719928999997,
     "page_size": 5000,
     "exhausted": true
   }
